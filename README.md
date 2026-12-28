@@ -1,0 +1,2 @@
+# temp-root-manager
+TEMP ROOT MANAGER ANDROID PROJECT
