@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TEMP ROOT MANAGER</title>
+<style>
+body {
+  background:#101820;
+  color:white;
+  font-family:Arial;
+  text-align:center;
+  padding:20px;
+}
+.card {
+  background:#1c2b38;
+  padding:22px;
+  border-radius:15px;
+  margin:18px 0;
+}
+h1 {color:#00e5a0;}
+button {
+  background:#00c98d;
+  color:#071b17;
+  border:0;
+  padding:15px;
+  width:100%;
+  border-radius:10px;
+  font-weight:bold;
+  margin-top:12px;
+}
+</style>
+</head>
+<body>
+
+<h1>TEMP ROOT MANAGER</h1>
+<p>Version 1.0</p>
+
+<div class="card">
+<h3>ROOT STATUS</h3>
+<h2 id="status">UNKNOWN</h2>
+<button onclick="checkRoot()">CHECK ROOT STATUS</button>
+</div>
+
+<div class="card">
+<h3>SESSION MANAGER</h3>
+<h2 id="session">INACTIVE</h2>
+<p>Restart detection: Enabled (web session only)</p>
+</div>
+
+<script>
+function checkRoot() {
+  document.getElementById("status").innerText =
+  "CHECKING...";
+
+  setTimeout(() => {
+    document.getElementById("status").innerText =
+    "NOT VERIFIED";
+  }, 1000);
+}
+</script>
+
+</body>
+</html>
